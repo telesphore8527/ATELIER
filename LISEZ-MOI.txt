@@ -1,0 +1,12 @@
+L'Atelier Beauté — Pack Site Vitrine Autonome
+=============================================
+
+Contenu du dossier après extraction :
+- index.html : le site complet (avec espace gérant intégré)
+- config.js  : tous vos textes, tarifs en FCFA, WhatsApp, email, avis et accès admin
+- images/    : toutes vos photos locales (chemins relatifs fonctionnels hors ligne)
+
+Pour modifier le site :
+1. Ouvrez index.html dans un navigateur.
+2. Cliquez sur "Espace gérant" en bas de page (ou ajoutez #gestion à l'URL, ou Ctrl+Shift+A).
+3. Entrez votre mot de passe, modifiez tout visuellement, puis exportez à nouveau.
